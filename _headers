@@ -3,3 +3,5 @@
   Access-Control-Allow-Origin: *
 /sw.js
   Cache-Control: no-cache
+/store/*
+  Access-Control-Allow-Origin: *
