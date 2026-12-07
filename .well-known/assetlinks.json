@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.trk390.montemps",
+        "sha256_cert_fingerprints": ["89:15:E8:64:35:21:D1:91:94:B7:8E:91:F4:5E:62:E7:1D:BD:5C:EB:F5:B2:AF:25:69:0E:37:CA:FC:3D:10:BA"]
+      }
+    }]
